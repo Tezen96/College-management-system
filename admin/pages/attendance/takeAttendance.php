@@ -34,15 +34,13 @@ if (mysqli_num_rows($result2) > 0) {
 
 //populate subjects 
 $subjects = [];
-if ($selected_class && $selected_semester) {
-    $sql3 = "SELECT DISTINCT s_name FROM subjects WHERE class = '$selected_class' AND semester = '$selected_semester'";
+    $sql3 = "SELECT DISTINCT s_name FROM subjects ";
     $result3 = mysqli_query($conn, $sql3);
     if (mysqli_num_rows($result3) > 0) {
         while ($row = mysqli_fetch_assoc($result3)) {
             $subjects[] = $row;
         }
     }
-}
 
 
 if (isset($_POST['save'])) {
@@ -213,8 +211,10 @@ if (isset($_POST['save'])) {
                         <select name="subject">
                             <option value="" disabled <?php echo empty($subjects) ? 'selected' : ''; ?>>Select subject</option>
                             <?php 
+                            // print_r($subjects);
                             if (!empty($subjects) && is_array($subjects)) {
                                 foreach ($subjects as $subject) {
+                                    echo "hello";
                                     $is_selected = isset($_POST['subject']) && $_POST['subject'] == $subject['s_name'] ? 'selected' : '';
                                     echo "<option value='" . htmlspecialchars($subject['s_name']) . "' $is_selected>" . htmlspecialchars($subject['s_name']) . "</option>";
                                 }

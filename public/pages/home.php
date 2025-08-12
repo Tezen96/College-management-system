@@ -171,7 +171,7 @@
 
             <div class="row justify-content-center align-items-center position-relative">
                 <div class="col-lg-8 mx-auto text-center">
-                    <h2 class="display-4 text-capitalize mb-4">get your future secured with YETI Int'l</h2>
+                    <h2 class="display-4 text-capitalize mb-4">get your future secured with Education Academy</h2>
                     <a href="?page=get-started" class="btn btn-cta">Grab Opportunity</a>
                 </div>
 

@@ -12,7 +12,7 @@
             <div class="col-lg-5">
                 <div class="info-box" data-aos="fade-up" data-aos-delay="200">
                     <h3>Contact Info</h3>
-                    <p>YETI College being established in 2005 AD and got official registration, reorganization and approval from Tribhuwan University in 4th Jan 2008 initially.</p>
+                    <p>Education Academy being established in 2005 AD and got official registration, reorganization and approval from Tribhuwan University in 4th Jan 2008 initially.</p>
 
                     <div class="info-item" data-aos="fade-up" data-aos-delay="300">
                         <div class="icon-box">

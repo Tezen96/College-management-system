@@ -8,7 +8,7 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
     $message = htmlspecialchars(trim($_POST['message']));
 
     // Admin email to receive the form
-    $to = "panditramjalamkumar@gmail.com";
+    $to = "pingsuresh3@gmail.com";
 
     // Construct the email subject and message body
     $emailSubject = "New Contact Form Submission: " . $subject;

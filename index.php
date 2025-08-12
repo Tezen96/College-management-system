@@ -1,7 +1,7 @@
 <?php
 // =======================================================
 // * Template Name: College management system
-// * Author: Chandan Kushwaha
+// * Author: Suresh Bk
 // =======================================================
 
 include 'helpers.php';

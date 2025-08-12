@@ -266,21 +266,7 @@ include('templates/header.php'); ?>
                     <i class="fas fa-align-justify"></i>
                 </button>
 
-                <?php
-                if ($_SESSION['role'] == 'admin') {
-                    ?>
-                    <div class="text-center text-light"
-                        style="margin-left: 350px; background-color: #C43D3D; padding: 10px; border: 1px solid red;">
-                        <p style="color: #fff;">WEBSITE ON UNDER MAINTENANCE <span id="statusText"></span></p>
-                        <label class="switch">
-                            <input type="checkbox" id="statusSwitch">
-                            <span class="slider"></span>
-                        </label>
-                    </div>
-                    <?php
-                }
-
-                ?>
+                
                 <div class="collapse navbar-collapse" id="navbarSupportedContent">
                     <ul class="nav navbar-nav ml-auto">
                         <li class="nav-item active">

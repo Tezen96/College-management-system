@@ -99,7 +99,7 @@ $collegeName = htmlspecialchars($collegeName, ENT_QUOTES, 'UTF-8');
             <hr>
             <div class="end-footer">
                 <div>
-                    <p class="py-2"><?php echo date("Y"); ?> &#169; <?php echo $collegeName; ?>, All Rights Reserved, Developed By: <a target="_blank" class="text-primary" href="https://github.com/kushwahachandanbtry"><u>Chandan Kushwaha</u></a></p>
+                    <p class="py-2"><?php echo date("Y"); ?> &#169; <?php echo $collegeName; ?>, All Rights Reserved, Developed By: <a target="_blank" class="text-primary" href="https://github.com/Tezen96"><u>Suresh Bk</u></a></p>
                 </div>
                 <div class="d-flex">
                     <div class="">
